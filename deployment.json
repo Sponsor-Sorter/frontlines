@@ -1,10 +1,10 @@
 {
   "site": "frontlines",
   "input": {
-    "kind": "actions",
-    "id": 16364675158,
-    "bytes": 805253258,
-    "sha256": "0c7924f5c42e6a638dbd25c8534e47bc2629bd442d777cfce1e63c3e46376203"
+    "kind": "release",
+    "tag": "baseline-1c4",
+    "bytes": 805253120,
+    "sha256": "f5338c9c86eb1d46e04012bce7fa45f0cea83fa54e218b5e407ffea776575555"
   },
   "input_integrity_sha256": "16987f659e658f3cc0cc8e59af44ecd742e6eaf631637ca08b12a1516f573aff",
   "release_tag": "baseline-1c4",
