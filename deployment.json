@@ -1,1 +1,12 @@
-{"site":"frontlines","canonicalUrl":"https://sponsorsorter.com/frontlines/","baselineOnly":true}
+{
+  "site": "frontlines",
+  "input": {
+    "kind": "actions",
+    "id": 16364675158,
+    "bytes": 805253258,
+    "sha256": "0c7924f5c42e6a638dbd25c8534e47bc2629bd442d777cfce1e63c3e46376203"
+  },
+  "input_integrity_sha256": "16987f659e658f3cc0cc8e59af44ecd742e6eaf631637ca08b12a1516f573aff",
+  "release_tag": "baseline-1c4",
+  "overlays": []
+}
