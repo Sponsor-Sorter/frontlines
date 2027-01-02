@@ -2,12 +2,12 @@
   "site": "frontlines",
   "input": {
     "kind": "release",
-    "tag": "frontlines125-source",
-    "bytes": 940881920,
-    "sha256": "ad76b1b1bf601321110f6d152523a99418e424c58df6cb271f0025c6e457b731"
+    "tag": "frontlines128-source",
+    "bytes": 943820800,
+    "sha256": "5f80c4e586590d5557ec5071266e2be12c77d4ed7973544c68fea383e990d327"
   },
-  "input_integrity_sha256": "46614293d0699d412a927a9fe59fc8cf69d96a644377aa57b71d37cb8086b1bd",
-  "release_tag": "frontlines125",
+  "input_integrity_sha256": "721d46b0d8b8be472f5c9527232a2f56a5b47f92887e46e60f16b6c1e96bffff",
+  "release_tag": "frontlines128",
   "overlays": [],
   "pipeline": "automatic-pinned-source-v1"
 }
